@@ -3,7 +3,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=jeevan-mantur&label=Profile%20views&color=0e75b6&style=flat" alt="jeevan-mantur" /> </p>
 
-- 🌱 I’m currently learning **C++**
+- 🌱 I’m currently learning NOTHING
 
 - 📫 How to reach me **jeevanmantur17@gmail.com**
 
